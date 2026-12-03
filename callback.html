@@ -1,0 +1,7 @@
+<!doctype html><html lang="id"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><style>body{font-family:system-ui,sans-serif;max-width:720px;margin:40px auto;padding:0 16px;line-height:1.6;color:#222;background:#fff}h1{color:#7a5a1e}code{background:#f3f0e8;padding:2px 6px;border-radius:4px;word-break:break-all}</style><title>Authorization</title></head><body>
+<h1>Kades Wowo Desk — authorization</h1>
+<p id="m">Reading code…</p>
+<p><code id="c"></code></p>
+<p>Copy the code above and give it to the owner's server (it expires quickly).</p>
+<script>var q=new URLSearchParams(location.search);var c=q.get('auth_code')||q.get('code');document.getElementById('m').textContent=c?'Authorization code:':'No code. '+(q.get('error')||'');document.getElementById('c').textContent=c||'';</script>
+</body></html>
